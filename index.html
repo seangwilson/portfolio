@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portfolio of Sean Wilson — developer and media producer building responsive web interfaces, software, video edits, and live broadcast productions.">
     <title>Sean Wilson | Portfolio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
@@ -31,7 +32,7 @@
                     <li><a href="#skills" class="nav-link">Skills</a></li>
                     <li><a href="#projects" class="nav-link">Projects</a></li>
                     <li><a href="#tech-stack" class="nav-link">Tech</a></li>
-                    <li><a href="mailto:cartridgebros@gmail.com" class="btn btn-outline">Contact</a></li>
+                    <li><a href="#contact" class="btn btn-outline">Contact</a></li>
                 </ul>
             </nav>
         </div>
@@ -39,7 +40,7 @@
 
     <main>
         <section id="hero" class="hero-section">
-            <div class="container hero-layout">
+            <div class="container">
                 <div class="hero-content">
                     <span class="hero-eyebrow">Developer &bull; Media Producer &bull; Live Ops</span>
                     <h1 class="hero-title">Building Digital Experiences</h1>
@@ -47,19 +48,10 @@
                         Creative developer and media producer focused on clean code, reliable workflows, and engaging digital experiences.
                     </p>
                     <div class="hero-actions">
-                        <a href="mailto:cartridgebros@gmail.com" class="btn btn-primary">Contact Me</a>
+                        <a href="#contact" class="btn btn-primary">Contact Me</a>
                         <a href="#projects" class="btn btn-outline hero-secondary-btn">View Projects</a>
                     </div>
                 </div>
-
-                <aside class="hero-panel" aria-label="Core focus areas">
-                    <h2 class="hero-panel-title">Core Focus</h2>
-                    <ul class="hero-panel-list">
-                        <li><strong>Web &amp; Software:</strong> HTML5, CSS3, JavaScript, Python &amp; SQL</li>
-                        <li><strong>Live Broadcast:</strong> Multi-camera OBS production &amp; stream ops</li>
-                        <li><strong>Delivery:</strong> Structured project planning &amp; technical training</li>
-                    </ul>
-                </aside>
             </div>
         </section>
 
@@ -193,10 +185,6 @@
                                 <td colspan="2">Frontend</td>
                             </tr>
                             <tr>
-                                <td>Frameworks &amp; Libraries</td>
-                                <td>None (Vanilla focus)</td>
-                            </tr>
-                            <tr>
                                 <td>Core Technologies</td>
                                 <td>HTML5, CSS3, JavaScript (ES6+)</td>
                             </tr>
@@ -235,9 +223,57 @@
                 </div>
             </div>
         </section>
+
+        <!-- Social & direct contact links sourced from Bootstrap Icons -->
+        <section id="contact" class="section-space">
+            <div class="container">
+                <h2 class="section-heading">Contact</h2>
+                <p class="contact-intro">
+                    Reach out directly by email or connect across social and streaming platforms.
+                </p>
+                <ul class="social-links-grid" aria-label="Contact and social media links">
+                    <li>
+                        <a href="mailto:cartridgebros@gmail.com" class="social-link-card" aria-label="Send an email to cartridgebros@gmail.com">
+                            <i class="bi bi-envelope social-icon" aria-hidden="true"></i>
+                            <span class="social-label">Email</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://twitter.com/cartridgebros" target="_blank" rel="noopener noreferrer" class="social-link-card" aria-label="Twitter / X profile (opens in a new tab)">
+                            <i class="bi bi-twitter-x social-icon" aria-hidden="true"></i>
+                            <span class="social-label">Twitter</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://instagram.com/cartridgebros" target="_blank" rel="noopener noreferrer" class="social-link-card" aria-label="Instagram profile (opens in a new tab)">
+                            <i class="bi bi-instagram social-icon" aria-hidden="true"></i>
+                            <span class="social-label">Instagram</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://twitch.tv/cartridgebros" target="_blank" rel="noopener noreferrer" class="social-link-card" aria-label="Twitch channel (opens in a new tab)">
+                            <i class="bi bi-twitch social-icon" aria-hidden="true"></i>
+                            <span class="social-label">Twitch</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://youtube.com/@cartridgebros" target="_blank" rel="noopener noreferrer" class="social-link-card" aria-label="YouTube channel (opens in a new tab)">
+                            <i class="bi bi-youtube social-icon" aria-hidden="true"></i>
+                            <span class="social-label">YouTube</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://bsky.app/profile/cartridgebros.studio" target="_blank" rel="noopener noreferrer" class="social-link-card" aria-label="Bluesky profile (opens in a new tab)">
+                            <i class="bi bi-bluesky social-icon" aria-hidden="true"></i>
+                            <span class="social-label">Bluesky</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </section>
     </main>
 
-    <footer id="contact" class="site-footer">
+    <footer class="site-footer">
         <div class="container">
             <p class="footer-copy">&copy; 2026 Sean Wilson. All rights reserved.</p>
             <div class="footer-contact">

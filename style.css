@@ -1,5 +1,5 @@
 /* ==========================================================================
-   1. Custom Properties (Theme Variables)
+   1. Custom Properties
    ========================================================================== */
 :root {
     --bg-primary: #121212;
@@ -90,23 +90,31 @@ img {
 .hero-content,
 .skills-grid > *,
 .projects-grid > *,
+.social-links-grid > *,
 .skills-table th,
 .skills-table td {
     min-width: 0;
 }
 
-/* Shared surface styling and hover lift for skill and project cards */
+/* Shared surface styling and hover lift for cards */
 .skill-card,
-.project-card {
+.project-card,
+.social-link-card {
     background-color: var(--surface-card);
     border: 1px solid var(--border-subtle);
     border-radius: var(--radius-md);
-    padding: 28px;
     transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
 }
 
+.skill-card,
+.project-card {
+    padding: 28px;
+}
+
 .skill-card:hover,
-.project-card:hover {
+.project-card:hover,
+.social-link-card:hover,
+.social-link-card:focus-visible {
     transform: translateY(-5px);
     border-color: var(--accent-primary);
     box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
@@ -249,11 +257,8 @@ img {
     background-position: center;
 }
 
-.hero-layout {
-    display: grid;
-    grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.85fr);
-    align-items: center;
-    gap: 40px;
+.hero-content {
+    max-width: 680px;
 }
 
 .hero-eyebrow {
@@ -289,30 +294,6 @@ img {
 .hero-secondary-btn {
     padding: 10px 24px;
     font-size: 1.05rem;
-}
-
-.hero-panel {
-    background-color: rgba(30, 30, 30, 0.88);
-    border: 1px solid var(--border-subtle);
-    border-left: 3px solid var(--accent-primary);
-    border-radius: var(--radius-md);
-    padding: 24px;
-}
-
-.hero-panel-title {
-    font-size: 0.9rem;
-    text-transform: uppercase;
-    letter-spacing: 1.5px;
-    color: var(--accent-text);
-    margin-bottom: 14px;
-}
-
-.hero-panel-list {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    font-size: 0.92rem;
-    color: var(--text-primary);
 }
 
 /* ==========================================================================
@@ -465,7 +446,48 @@ img {
 }
 
 /* ==========================================================================
-   10. Footer
+   10. Contact & Social Links
+   ========================================================================== */
+.contact-intro {
+    font-size: 1.05rem;
+    max-width: 720px;
+    margin-bottom: 24px;
+    color: var(--text-primary);
+}
+
+.social-links-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 16px;
+}
+
+.social-link-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 20px;
+    color: var(--text-light);
+}
+
+.social-icon {
+    font-size: 1.35rem;
+    line-height: 1;
+    color: var(--accent-text);
+}
+
+.social-label {
+    font-weight: 700;
+    font-size: 0.95rem;
+    letter-spacing: 0.4px;
+}
+
+.social-link-card:hover .social-icon,
+.social-link-card:focus-visible .social-icon {
+    color: var(--text-light);
+}
+
+/* ==========================================================================
+   11. Footer
    ========================================================================== */
 .site-footer {
     padding: 40px 0;
@@ -495,7 +517,7 @@ img {
 }
 
 /* ==========================================================================
-   11. Responsive Adjustments & Reduced Motion
+   12. Responsive Adjustments & Reduced Motion
    ========================================================================== */
 @media (max-width: 768px) {
     .nav-bar {
@@ -524,11 +546,6 @@ img {
     .hero-section {
         min-height: auto;
         padding: 48px 0;
-    }
-
-    .hero-layout {
-        grid-template-columns: 1fr;
-        gap: 28px;
     }
 
     .hero-title {
