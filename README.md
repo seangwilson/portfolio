@@ -4,7 +4,7 @@ A responsive personal portfolio website built for my Web Development course at N
 
 ## Overview
 
-- **Live Contact:** [cartridgebros@gmail.com](mailto:cartridgebros@gmail.com)
+- **Business inquiries:** [cartridgebros@gmail.com](mailto:cartridgebros@gmail.com)
 - **GitHub:** [@seangwilson](https://github.com/seangwilson)
 
 ## Key Features
